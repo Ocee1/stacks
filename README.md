@@ -1,0 +1,2 @@
+# stacks
+An expense aggregator
